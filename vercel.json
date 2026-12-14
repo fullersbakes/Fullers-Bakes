@@ -1,0 +1,1 @@
+{"version":2,"outputDirectory":"public","functions":{"api/order.js":{"includeFiles":"public/catalog.json"}}}
