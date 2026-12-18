@@ -5,7 +5,7 @@
   "closes": "",
   "collection": {
     "address": "Rathcormac",
-    "day": "Wednesday",
+    "day": "Wednesdays",
     "time": "12pm - 3pm"
   },
   "products": [
@@ -14,7 +14,7 @@
       "name": "Christmas Assortment Box",
       "description": "6 piece assorted box full of chrstmas specials",
       "price": 25,
-      "stock": 75,
+      "stock": 0,
       "image": ""
     },
     {
@@ -22,7 +22,7 @@
       "name": "Mystery Box",
       "description": "Suprise 6 pieces",
       "price": 25,
-      "stock": 50,
+      "stock": 0,
       "image": ""
     }
   ]
