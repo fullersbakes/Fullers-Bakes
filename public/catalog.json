@@ -1,1 +1,29 @@
-{"announcement":"Small batches • Full of flavour","enabled":false,"opens":"","closes":"","collection":{"address":"To be confirmed","day":"To be confirmed","time":"To be confirmed"},"products":[{"id":"cookie","name":"Chocolate Chunk Cookie","description":"Example product — replace before launch.","price":4,"stock":24,"image":""},{"id":"brownie","name":"Chocolate Brownie","description":"Example product — replace before launch.","price":4.5,"stock":12,"image":""},{"id":"loaded","name":"Loaded Cookie","description":"Example product — replace before launch.","price":5,"stock":0,"image":""}]}
+{
+  "announcement": "Christmas Assortment Box",
+  "enabled": true,
+  "opens": "",
+  "closes": "",
+  "collection": {
+    "address": "Rathcormac",
+    "day": "Confirm after Purchase",
+    "time": "Confirm after Purchase"
+  },
+  "products": [
+    {
+      "id": "cookie",
+      "name": "Christmas Assortment Box",
+      "description": "6 piece assorted box full of chrstmas specials",
+      "price": 25,
+      "stock": 75,
+      "image": ""
+    },
+    {
+      "id": "brownie",
+      "name": "Mystery Box",
+      "description": "Suprise 6 pieces",
+      "price": 25,
+      "stock": 50,
+      "image": ""
+    }
+  ]
+}
